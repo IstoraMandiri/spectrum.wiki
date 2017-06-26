@@ -2,7 +2,7 @@
 
 We want to encourage all types of contribution to the Spectrum project, and we are pleased to announce a new program that allows you to be rewarded with: 
 
-* DigixDAO tokens (DGD), AND;
+* A fixed number of DigixDAO tokens (DGD), AND;
 * Exclusive **Spectrum Contributor Badges** (SCB)
 
 ## Spectrum Contributor Badges (SCB)
