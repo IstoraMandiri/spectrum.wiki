@@ -15,7 +15,7 @@ There will be an initial bounty pool of 1,000 DGD (roughly 100,000 USD as of Jun
 
 Rewards given will be adjusted based on the quality of the submission and assigned a USD-equivalent bounty (to protect from price fluctuations).
 
-A collection of issues have already been created for developers/designers to get started with, and **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. 
+A collection of issues have [already been created](https://github.com/spectrum/spectrum/issues) for developers/designers to get started with, and **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. 
 
 ## How to Claim
 
