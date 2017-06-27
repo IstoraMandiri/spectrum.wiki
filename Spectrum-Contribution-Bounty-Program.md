@@ -19,7 +19,7 @@ Rewards given will be adjusted based on the quality of the submission and fixed 
 
 Each issue submitted will be vetted and assigned a bounty based on it's difficulty, priority and overall benefit to Spectrum. Over 50 issues have already been created for developers/designers to get started with, but **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. The author reserves the right to reject any issue for any reason, but any issue that is eventually assigned a bounty (or implemented by the author) will be rewarded.
 
-## How to Claim
+## How to Claim
 
 You will need to have a github account in order to make or request issues.
 
