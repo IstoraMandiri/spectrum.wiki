@@ -4,7 +4,7 @@ We wish to encourage many types of contribution to the Spectrum project, and we 
 
 ## Rewards on Offer
 
-There will be an initial bounty pool of 1,000 DGD (roughly $100,000 as of June '17), potentially increasing if the scheme is successful.
+There will be an initial bounty pool of 1,000 DGD (roughly 100,000 USD as of June '17), potentially increasing if the scheme is successful.
 
 |Action|Reward (DGD)|Equivalent Value (USD)|
 |---|---|---|
