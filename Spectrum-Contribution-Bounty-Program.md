@@ -1,6 +1,6 @@
 ### 🚨 Announcement for all Developers, Designers, Architects and Community Members
 
-We want to encourage all types of contribution to the Spectrum project, and we are pleased to announce a new program that allows you to be rewarded with DigixDAO tokens (DGD).
+We wish to encourage many types of contribution to the Spectrum project, and we are pleased to announce a new program that allows contributors to be rewarded with DigixDAO tokens (DGD).
 
 ## Rewards on Offer
 
