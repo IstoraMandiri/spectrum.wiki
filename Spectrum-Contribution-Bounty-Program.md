@@ -13,7 +13,7 @@ There will be an initial bounty pool of 1,000 DGD (roughly $100,000 as of June '
 |*Responsibly disclose* a critical bug or security issue|1 - 100|100 - 10,000|
 |Solve a github issue|Priced per issue|1 - 2,000|
 
-Rewards given will be adjusted based on the quality of the submission and fixed adjusted to USD to protect the submitted from price fluctuations.
+Rewards given will be adjusted based on the quality of the submission and assigned a USD-equivalent bounty (to protect from price fluctuations).
 
 A collection of issues have already been created for developers/designers to get started with, and **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. 
 
@@ -56,7 +56,7 @@ Please view the existing list of issues to solve for reference. At this stage, t
 
 After the issue has been approved by the project owner, the issue creator will be rewarded in due course by publishing an Ethereum address they control. The reward transaction id will then be published on the thread. *Please be aware of the pseudo-anonymous nature of blockchain assets before posting your address.*
 
-### Issue pricing
+**Issue pricing**
 
 The next stage is that the issue is assigned a bounty by the project owner. This bounty will be based on:
 
