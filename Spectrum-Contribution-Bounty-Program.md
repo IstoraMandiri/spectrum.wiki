@@ -17,9 +17,10 @@ Rewards given will be adjusted based on the quality of the submission and assign
 
 A collection of issues have [already been created](https://github.com/spectrum/spectrum/issues) for developers/designers to get started with, and **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. 
 
-Here are a few existing examples: 
+Issues are listed with their current reward in the format `[USD] Issue name`. Here are a few existing examples: 
 
 * [[100] Configuration option for displaying an overlay for transactions](https://github.com/spectrum/spectrum/issues/23)
+* [[700] Internationalization (i18n)](https://github.com/spectrum/spectrum/issues/4)
 * [[800, 200, 200] Design new UX and theme for Spectrum](https://github.com/spectrum/spectrum/issues/16)
 * [[50] Global Gas Price Slider](https://github.com/spectrum/spectrum/issues/12)
 
