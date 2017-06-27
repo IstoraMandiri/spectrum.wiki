@@ -12,6 +12,7 @@ SCB will be credited to a registry of Github Accounts on the Kovan network. A sm
 SCB are *untradeable* credits that have the following benefits:
 
 * SCB will act as reputation tokens, and provide an anti-sybil "proof of contribution" metric for future decision making systems.
+* SCB give you first priority on claiming new issues (at the author's discretion).
 * When Spectrum Utility Tokens (UST) are launched, SCB holders will be credited with SUT on the mainnet at a rate of 0.2 SUT per SCB. SUT can be burned anytime for 1:1 DGD.
 
 ## Rewards on Offer
