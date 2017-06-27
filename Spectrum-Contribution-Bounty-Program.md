@@ -1,4 +1,4 @@
-### 🚨 Announcement for all Developers, Designers, Ideas People and Community Members
+### 🚨 Announcement for all Developers, Designers, Architects and Community Members
 
 We want to encourage all types of contribution to the Spectrum project, and we are pleased to announce a new program that allows you to be rewarded with DigixDAO tokens (DGD).
 
@@ -15,9 +15,7 @@ There will be an initial bounty pool of 1,000 DGD (roughly $100,000 as of June '
 
 Rewards given will be adjusted based on the quality of the submission and fixed adjusted to USD to protect the submitted from price fluctuations.
 
-## Issue Pricing
-
-Each issue submitted will be vetted and assigned a bounty based on it's difficulty, priority and overall benefit to Spectrum. Over 50 issues have already been created for developers/designers to get started with, but **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. The author reserves the right to reject any issue for any reason, but any issue that is eventually assigned a bounty (or implemented by the author) will be rewarded.
+A collection of issues have already been created for developers/designers to get started with, and **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. 
 
 ## How to Claim
 
@@ -34,13 +32,12 @@ The opportunity to create issues for feature suggestions and bugfixes are open t
 * Frivolous issues; not serious or obviously unacceptable
 * Low effort issues; vague, poorly written, badly explained, or obviously spam-like attempts to get rewards
 
-Additionally, the author reserves the right to reject any issue for any reason - but usually because the suggestion falls out of the current scope of the Spectrum project (e.g. "Support Dogecoin", "Accept Visa Payments" or "Block VPN access"). Unfortunately guidelines for this are difficult to define and to begin will be determined on a case by case.
+Additionally, the project owner reserves the right to reject any issue for any reason - but usually because the suggestion falls out of the current scope of the Spectrum project (e.g. "Support Dogecoin", "Accept Visa Payments" or "Block VPN access"). Unfortunately guidelines for this are difficult to define and to begin will be determined on a case by case.
 
 **The kind of issue we DO want are:**
 
 * Clearly and comprehensively defined
 * Unique and innovative ideas
-* Correctly tagged
 
 We welcome a wide range of issue types, including:
 
@@ -49,34 +46,47 @@ We welcome a wide range of issue types, including:
 * Bugs
 * Refactoring opportunities
 
-Please view the existing list of issues to solve for reference. For security related issues, please contact the author directly.
+For security related issues, please contact the project owner directly.
 
-At this stage, there won't be any required template for the issue, but to maximise the reward of offer, we suggest reading the following guides:
+Please view the existing list of issues to solve for reference. At this stage, there won't be any required template for the issue, but to maximise the reward of offer, we suggest reading the following guides:
 
 1. https://wiredcraft.com/blog/how-we-write-our-github-issues/
 2. https://github.com/necolas/issue-guidelines/blob/master/CONTRIBUTING.md
 3. https://www.zenhub.com/blog/best-practices-for-github-issues/
 
-After the issue has been approved by the author, the issue creator will be rewarded in due course by publishing an Ethereum address they control. The reward transaction id will then be published on the thread and the issue will be closed. *Please be aware of the pseudo-anonymous nature of blockchain assets before posting your address.*
+After the issue has been approved by the project owner, the issue creator will be rewarded in due course by publishing an Ethereum address they control. The reward transaction id will then be published on the thread. *Please be aware of the pseudo-anonymous nature of blockchain assets before posting your address.*
+
+### Issue pricing
+
+The next stage is that the issue is assigned a bounty by the project owner. This bounty will be based on:
+
+* The difficulty of the issue
+* The estimated time taken to complete the issue
+* The long term usefulness of the issue to the Spectrum project
+* The priority of the issue compared to other pending issues
 
 ### Requesting Issues
 
-Each issue that is currently unassigned is available for anyone with a github account to 'request' (even the submitter of the issue). To request an issue, the requester must post in the issue thread with the following details:
+Typically, once the bounty is assigned, designers, developers and architects can either submit a PR or request that the issue is assigned to them. Some issues (such as design competitions) may have different rules that will be described in the issue.
+
+Note that requesting assignment of an issue is *not* mandatory; you may submit PRs for existing issues without requesting to be assigned to them. Acceptable PRs will be merged on a first come first serve basis, even during the request phase. Once an issue has been assigned, PRs that come from anyone but the assignee will be rejected (up until the issue becomes unassigned).
+
+To request assignment of an issue, the requester must post in the issue thread with the following details:
 
 * Time estimate to solve the issue
 * If a new requester, provide supporting evidence to show that you qualify to be assigned the issue (e.g. links to work, written explanation)
 
-When the first issue request is made, a 2 day window will begin to allow other users to also want to request the issue. After 2 days, the author will either determine which requester is assigned the issue, extend the availability window, or reject the requester(s). Previous contributions, time estimates, and existing code/design quality will be taken into account in making the decision as to which requester is assigned to the issue.
+When the first issue request is made, a 2 day window will begin to allow other users to also want to request the issue. After 2 days, the project owner will either determine which requester is assigned the issue, extend the availability window, or reject the requester(s). Previous contributions, time estimates, and existing code/design quality will be taken into account in making the decision as to which requester is assigned to the issue.
 
-Each issue will have a USD-value bounty, which will rewarded in DGDs.
+If an agreed-to deadline (+10% leeway) is missed by the assignee, the issue will become unassigned, and requesting process and/or first come first serve PR system will be begin once again.
 
 ### Completing Issues
 
 After being assigned to the issue, assignees should track their progress using the github issue thread.
 
-If the work completed requires touching the code base (not including theoretical or design based issues), you should fork the repo and complete the issue in a branch relating to referencing the issue. To submit the issue for completion, submit a pull request against the development branch.
+If the work completed requires modifying the code base (i.e. not solvable within the issue thread such as theoretical or design ideas), you should fork the repo and complete the issue in a branch relating to referencing the issue. To submit the issue for completion, submit a pull request against the development branch.
 
-Pending review from the author, the issue will be merged or further changes will be requested (if the PR was not satisfactory, you have two opportunities to update and resubmit it). Upon being merged, the assignee should submit their Ethereum address for receipt of the pre-agreed to reward.
+Pending review from the project owner, the issue will be merged or further changes will be requested (if the PR was not satisfactory, you have two opportunities to update and resubmit it). Upon being merged, the assignee should submit their Ethereum address for receipt of the pre-agreed to reward.
 
 Shortly after, the reward will be sent to this address - the USD-value of DGDs will be determined by an aggregate market rate at the point of making this transaction.
 
