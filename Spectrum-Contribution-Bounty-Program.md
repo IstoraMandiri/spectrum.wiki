@@ -8,10 +8,10 @@ There will be an initial bounty pool of 1,000 DGD (roughly $100,000 as of June '
 
 |Action|Reward (DGD)|Equivalent Value (USD)|
 |---|---|---|
-|Create an new github issue with innovative enhancement|0.01 - 0.2|$1 - $20|
-|Create an new github issue with a verified non-critical bug|0.1 - 1|$10 - $100|
-|*Responsibly disclose* a critical bug or security issue|1 - 100|$10 - $10,000|
-|Solve a github issue|Priced per issue|$1 - $2,000|
+|Create an new github issue with innovative enhancement|0.01 - 0.2|1 - 20|
+|Create an new github issue with a verified non-critical bug|0.1 - 1|10 - 100|
+|*Responsibly disclose* a critical bug or security issue|1 - 100|100 - 10,000|
+|Solve a github issue|Priced per issue|1 - 2,000|
 
 Rewards given will be adjusted based on the quality of the submission and fixed adjusted to USD to protect the submitted from price fluctuations.
 
