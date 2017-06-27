@@ -13,7 +13,7 @@ There will be an initial bounty pool of 1,000 DGD (roughly 100,000 USD as of Jun
 |*Responsibly disclose* a critical bug or security issue|1 - 100|100 - 10,000|
 |Solve a github issue|Priced per issue|1 - 2,000|
 
-Rewards given will be adjusted based on the quality of the submission and assigned a USD-equivalent bounty (to protect from price fluctuations).
+Rewards will be issued in DGD, and accepted issues will assigned a USD-equivalent bounty (to protect from price fluctuations).
 
 A collection of issues have [already been created](https://github.com/spectrum/spectrum/issues) for developers/designers to get started with, and **we are now accepting submissions for any and all ideas that could be implemented in Spectrum**. 
 
