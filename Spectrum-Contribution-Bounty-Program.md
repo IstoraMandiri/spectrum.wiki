@@ -45,6 +45,7 @@ We welcome a wide range of issue types, including:
 * UX/UI improvement suggestions (web design)
 * Bugs
 * Refactoring opportunities
+* Dapplet Ideas
 
 For security related issues, please contact the project owner directly.
 
