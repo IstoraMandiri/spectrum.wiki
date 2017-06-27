@@ -86,17 +86,19 @@ To request assignment of an issue, the requester must post in the issue thread w
 
 When the first issue request is made, a 2 day window will begin to allow other users to also want to request the issue. After 2 days, the project owner will either determine which requester is assigned the issue, extend the availability window, or reject the requester(s). Previous contributions, time estimates, and existing code/design quality will be taken into account in making the decision as to which requester is assigned to the issue.
 
-If an agreed-to deadline (+10% leeway) is missed by the assignee, the issue will become unassigned, and requesting process and/or first come first serve PR system will be begin once again.
-
 ### Completing Issues
+
+Please read the [Contribution Guide](https://github.com/spectrum/spectrum/wiki/Contribution-Guide) before submitting PRs.
 
 After being assigned to the issue, assignees should track their progress using the github issue thread.
 
 If the work completed requires modifying the code base (i.e. not solvable within the issue thread such as theoretical or design ideas), you should fork the repo and complete the issue in a branch relating to referencing the issue. To submit the issue for completion, submit a pull request against the development branch.
 
-Pending review from the project owner, the issue will be merged or further changes will be requested (if the PR was not satisfactory, you have two opportunities to update and resubmit it). Upon being merged, the assignee should submit their Ethereum address for receipt of the pre-agreed to reward.
+Pending review from the project owner, the issue will be merged or further changes will be requested (if the PR was not satisfactory, you have two opportunities to update and resubmit it, and will be merged at the discrecion of the project owner). Upon being merged, the assignee should submit their Ethereum address for receipt of the pre-agreed to reward.
 
 Shortly after, the reward will be sent to this address - the USD-value of DGDs will be determined by an aggregate market rate at the point of making this transaction.
+
+If an agreed-to deadline (+10% leeway) is missed by the assignee, the issue will become unassigned, and requesting process and/or first come first serve PR system will be begin once again.
 
 ### Community Discussion
 
