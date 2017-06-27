@@ -22,7 +22,6 @@ There will be an initial bounty pool of 1,000 DGD (about $80,000 as of 27/06), p
 
 |Action|Reward (DGD + SCB)|
 |---|---|
-|Refer a new user to Spectrum using a referral link *|0.001|
 |Create an new github issue with innovative suggestion|0.01 - 0.05|
 |Create an new github issue with a verified non-critical bug|0.1 - 1|
 |*Responsibly disclose* a critical bug or security issue|1 - 100|
