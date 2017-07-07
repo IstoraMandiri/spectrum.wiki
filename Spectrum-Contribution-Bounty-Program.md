@@ -110,7 +110,11 @@ https://gitter.im/spectrum
 
 |Issue|USD Value|DGD Value|User|Tx|
 |---|---|---|---|---|
-|#42|3|x|@Prioriat|y|
-|#42|3|x|@Prioriat|y|
-|#42|3|x|@Prioriat|y|
-|#42|3|x|@Prioriat|y|
+|[37](https://github.com/spectrum/spectrum/issues/37)|Prioriat|8|x|
+|[46](https://github.com/spectrum/spectrum/issues/46)|Prioriat|10|x|
+|[45](https://github.com/spectrum/spectrum/issues/45)|Prioriat|3|x|
+|[44](https://github.com/spectrum/spectrum/issues/44)|Prioriat|3|x|
+|[43](https://github.com/spectrum/spectrum/issues/43)|Prioriat|3|x|
+|[42](https://github.com/spectrum/spectrum/issues/42)|Prioriat|3|x|
+|[40](https://github.com/spectrum/spectrum/issues/40)|Prioriat|1|x|
+|[39](https://github.com/spectrum/spectrum/issues/39)|Prioriat|3|x|
