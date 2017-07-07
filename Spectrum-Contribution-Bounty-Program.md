@@ -109,7 +109,7 @@ https://gitter.im/spectrum
 ### Payouts
 
 |Issue|USD Value|DGD Value|User|Tx|
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 |#42|3|x|@Prioriat|y|
 |#42|3|x|@Prioriat|y|
 |#42|3|x|@Prioriat|y|
