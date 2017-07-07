@@ -102,4 +102,15 @@ If an agreed-to deadline (+10% leeway) is missed by the assignee, the issue will
 
 ### Community Discussion
 
-TODO: A gitter channel has been opened for developers to discuss any and all aspects of spectrum
+A gitter channel has been opened for developers to discuss any and all aspects of spectrum
+
+https://gitter.im/spectrum
+
+### Payouts
+
+|Issue|USD Value|DGD Value|User|Address|Tx|
+|---|---|---|---|---|---|
+|#42|3|x|@Prioriat|0xFE7FB7f348336508130973ca872251541Bb92cD1|y|
+|#42|3|x|@Prioriat|0xFE7FB7f348336508130973ca872251541Bb92cD1|y|
+|#42|3|x|@Prioriat|0xFE7FB7f348336508130973ca872251541Bb92cD1|y|
+|#42|3|x|@Prioriat|0xFE7FB7f348336508130973ca872251541Bb92cD1|y|
