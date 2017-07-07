@@ -115,7 +115,7 @@ https://gitter.im/spectrum
 * 👮 Security Vulnerability
 
 |Type|Issue|User|Bounty|DGDs|Tx|
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 |💡|[#37](https://github.com/spectrum/spectrum/issues/37)|Prioriat|8|x|y|
 |💡|[#46](https://github.com/spectrum/spectrum/issues/46)|Prioriat|10|x|y|
 |💡|[#45](https://github.com/spectrum/spectrum/issues/45)|Prioriat|3|x|y|
