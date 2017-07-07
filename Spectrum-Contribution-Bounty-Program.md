@@ -108,7 +108,7 @@ https://gitter.im/spectrum
 
 ### Payouts
 
-|Issue|USD Value|DGD Value|User|Tx|
+|Issue|User|Bounty|DGDs|Tx|
 |---|---|---|---|---|
 |[#37](https://github.com/spectrum/spectrum/issues/37)|Prioriat|8|x|y|
 |[#46](https://github.com/spectrum/spectrum/issues/46)|Prioriat|10|x|y|
