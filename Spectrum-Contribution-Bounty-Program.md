@@ -106,7 +106,7 @@ A gitter channel has been opened for developers to discuss any and all aspects o
 
 https://gitter.im/spectrum
 
-### Payouts
+### Payouts
 
 |Issue|USD Value|DGD Value|User|Address|Tx|
 |---|---|---|---|---|---|
