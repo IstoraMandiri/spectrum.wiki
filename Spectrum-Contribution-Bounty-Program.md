@@ -116,11 +116,11 @@ https://gitter.im/spectrum
 
 |Type|Issue|User|Bounty|DGDs|Tx|
 |---|---|---|---|---|---|
-|💡|[#37](https://github.com/spectrum/spectrum/issues/37)|Prioriat|8|x|y|
-|💡|[#46](https://github.com/spectrum/spectrum/issues/46)|Prioriat|10|x|y|
-|💡|[#45](https://github.com/spectrum/spectrum/issues/45)|Prioriat|3|x|y|
-|💡|[#44](https://github.com/spectrum/spectrum/issues/44)|Prioriat|3|x|y|
-|💡|[#43](https://github.com/spectrum/spectrum/issues/43)|Prioriat|3|x|y|
-|💡|[#42](https://github.com/spectrum/spectrum/issues/42)|Prioriat|3|x|y|
-|💡|[#40](https://github.com/spectrum/spectrum/issues/40)|Prioriat|1|x|y|
-|💡|[#39](https://github.com/spectrum/spectrum/issues/39)|Prioriat|3|x|y|
+|💡|[#37](https://github.com/spectrum/spectrum/issues/37)|Prioriat|8|0.13|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#46](https://github.com/spectrum/spectrum/issues/46)|Prioriat|10|0.16|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#45](https://github.com/spectrum/spectrum/issues/45)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#44](https://github.com/spectrum/spectrum/issues/44)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#43](https://github.com/spectrum/spectrum/issues/43)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#42](https://github.com/spectrum/spectrum/issues/42)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#40](https://github.com/spectrum/spectrum/issues/40)|Prioriat|1|0.01|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+|💡|[#39](https://github.com/spectrum/spectrum/issues/39)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
