@@ -124,3 +124,7 @@ https://gitter.im/spectrum
 |💡|[#42](https://github.com/spectrum/spectrum/issues/42)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
 |💡|[#40](https://github.com/spectrum/spectrum/issues/40)|Prioriat|1|0.01|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
 |💡|[#39](https://github.com/spectrum/spectrum/issues/39)|Prioriat|3|0.05|[0x55c...ce3](https://etherscan.io/tx/0x55c6a18e50117123bb8df31aac9f47dc3cfa050a557897c3665b4b8cb864ece3)|
+||[#30](https://github.com/spectrum/spectrum/issues/39)|nunohora|200|3.96|[0xcc5...43d](https://etherscan.io/tx/0xcc5138d700f670eda20ec1e224a7aa69205667971245da96e082ee539b75043d)|
+
+
+https://etherscan.io/tx/0xcc5138d700f670eda20ec1e224a7aa69205667971245da96e082ee539b75043d
